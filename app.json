@@ -7,6 +7,9 @@
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
     "backgroundColor": "#F6F7F4",
+    "experiments": {
+      "baseUrl": "/clearspend"
+    },
     "ios": {
       "supportsTablet": true,
       "bundleIdentifier": "com.clearspend.app"
@@ -25,8 +28,11 @@
       "favicon": "./assets/favicon.png",
       "name": "ClearSpend — Budgets & Expenses",
       "shortName": "ClearSpend",
+      "description": "Offline-first personal budgets, expenses, charts, and CSV backup tracker.",
       "themeColor": "#0F766E",
-      "backgroundColor": "#F6F7F4"
+      "backgroundColor": "#F6F7F4",
+      "display": "standalone",
+      "startUrl": "/clearspend/"
     },
     "plugins": [
       "expo-sharing"
